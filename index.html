@@ -22,6 +22,11 @@
         <div class="campo-grupo">
             <input type="text" id="nome" placeholder="Nome da Tarefa">
             <input type="number" id="horas" placeholder="Quantidade de Horas">
+            <select id="urgencias">
+                <option value="semUrgencia">Sem Urgência - Preço Normal</option>
+                <option value="Urgente">Urgente + 20%</option>
+                <option value="muitaUrgencia">Muita Urgência + 50%</option>
+            </select>
             <button class="adicionar" onclick="adicionarTarefa()">Adicionar</button>
         </div>
 

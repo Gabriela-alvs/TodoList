@@ -138,3 +138,14 @@ td button {
     h1 { font-size: 3rem; }
     
 }
+
+#urgencias {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 20px;
+    background: #e6e6e6;
+    font-size: 14px;
+    outline: none;
+}
