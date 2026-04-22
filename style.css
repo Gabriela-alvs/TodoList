@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Meie+Script&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: radial-gradient(circle at center, #cfe8e8, #7fb3b3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #3b6e6e;
+    padding: 20px;
+}
+
+
+.container {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+    transition: max-width 0.3s ease;
+}
+
+
+h1 {
+    text-align: center;
+    font-family: "Meie Script", cursive;
+    margin-bottom: 5px;
+    
+}
+
+h2 {
+    font-family: "Meie Script", cursive;
+    text-align: center;
+    color: #3b6e6e;
+    font-weight: normal;
+    font-size: 1.5rem;
+}
+
+
+input {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 20px;
+    background: #e6e6e6;
+    font-size: 14px;
+    outline: none;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+
+.input-group input {
+    flex: 1;
+    text-align: center;
+}
+
+
+button {
+    padding: 12px 15px;
+    background: #6ec1c1;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+    width: 100%;
+}
+
+button:hover {
+    background: #4aa3a3;
+}
+
+
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+th {
+    color: #a21818;
+    font-family: "Meie Script", cursive;
+    font-size: 20px;
+    padding: 10px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+}
+
+td button {
+    background: transparent;
+    color: #098e7f;
+    border: 1px solid #075e62;
+    padding: 5px 10px;
+    border-radius: 6px;
+    width: auto;
+}
+
+
+#orcamento {
+    margin-top: 20px;
+    padding: 15px;
+    background: #dcdcdc;
+    border-radius: 15px;
+}
+
+#total-final {
+    background: #4aa3a3;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 8px;
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+
+@media (max-width: 480px) {
+    .container {
+        padding: 25px 15px;
+    }
+    h1 { font-size: 3rem; }
+    
+}
